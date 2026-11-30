@@ -323,3 +323,13 @@ body{font-family:var(--sans);color:var(--ink);font-size:9.5pt;line-height:1.7;-w
 .bq img{width:34mm;height:34mm;display:block;margin:0 auto;padding:2.5mm;background:#fff;border-radius:1mm}
 .bq .bl{margin-top:2.6mm;font-size:9.5pt;font-weight:700;letter-spacing:.06em}
 .bq .url{margin-top:.8mm;font-size:7.8pt;color:var(--sub);line-height:1.4;word-break:break-all}
+
+/* ── 封面＋封底：下方赭紅色帶（11/30 老師選定方案 A-②） ── */
+.cover::before,.back::before{content:"";position:absolute;left:0;right:0;bottom:0;background:#A0553C}
+.cover::before{height:calc(44mm + var(--b))}
+.back::before{height:calc(40mm + var(--b))}
+.cover .cv-bot{border-top:none;padding-top:0}
+.back .m{bottom:11mm}
+.cover .cv-bot .cv-t1,.cover .cv-bot .cv-date,.back .bc-t{color:#F2DDD0}
+.cover .cv-bot .cv-t2,.cover .cv-bot .cv-book,.back .bc-s{color:#FBF8F3}
+.cover .cv-bot .dm,.back .bc-bot .dm{color:#F6E3D6}
